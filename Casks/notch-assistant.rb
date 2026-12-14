@@ -1,7 +1,7 @@
 cask "notch-assistant" do
   # renovate: datasource=custom.notch-assistant-releases depName=shmileee/notch-assistant
-  version "0.5.1"
-  sha256 "09e636a207b09ccc1fe1fb0b70195702b9c4ecf41efba23e0c17b08234ab12f6"
+  version "0.6.0"
+  sha256 "806e03056c0a91d004ecabca5c6703018571bb4302e5291fe03597c4be1cd7c4"
 
   url "https://github.com/shmileee/notch-assistant/releases/download/v#{version}/NotchAssistant-#{version}-arm64.zip"
   name "Notch Assistant"
